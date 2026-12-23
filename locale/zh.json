@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Workspace 自動推頂",
+    "description": "當工作區內有符合條件的會話開始 Agent run（idle → running），自動把該工作區移到 Workspace list 最頂。所有 idle → running 轉換都計：scheduled reminder、背景 job wakeup、goal round 與 subagent 訊息同樣會觸發。此為 Host-only plugin，只改持久的 Workspace 順序，不改會話順序、釘選、封存、選取或收合狀態。run 完結（idle、cancel 或 error）後，工作區會留在最頂；手動拖動會保留至該工作區下一次 run。可在「插件」頁啟用或停用。把本 plugin 設定中的 includeHiddenSessions 設為 true（預設 false）可把 subagent 與 side 會話也計入。封存的會話永不計算。排序寫入失敗只會寫入 log。",
+    "detail": "docs/DETAIL.zh.md"
+  }
+}

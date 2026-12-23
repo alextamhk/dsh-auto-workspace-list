@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Workspace auto-promote",
+    "description": "Promotes a Workspace to the top of the Workspace list when an eligible Session in it starts an Agent run (idle → running). All idle → running transitions count: scheduled reminders, background-job wakeups, goal rounds and subagent messages also trigger it. Host-only; changes only the persistent Workspace order, never Session order, pins, archives, selection or collapsed state. After the run ends (idle, cancel or error) the Workspace stays at the top; a manual drag is kept until that Workspace's next run. Toggle it in Plugins. To also count subagent and side Sessions, set includeHiddenSessions to true in this plugin's config (default false). Archived Sessions never count. Order-write failures are only logged.",
+    "detail": "docs/DETAIL.md"
+  }
+}
